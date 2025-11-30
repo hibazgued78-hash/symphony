@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Modifier Article{% endblock %}
+
+{% block body %}
+<h2>Modifier un article</h2>
+
+{{ form_start(form, {'attr': {'novalidate': 'novalidate'}}) }}
+{{ form_widget(form) }}
+<button type="submit" class="btn btn-success">Modifier</button>
+{{ form_end(form) }}
+{% endblock %}
